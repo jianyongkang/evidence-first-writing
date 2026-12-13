@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-First Writing"
+  short_description: "Evidence-led academic narrative and natural Chinese or English writing."
+  default_prompt: "Use $evidence-first-writing to revise this text for a clear, evidence-supported argument and natural expression without changing facts or scientific scope."
